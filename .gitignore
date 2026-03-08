@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+
+# Environment variables
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# uv
+uv.lock
+
+# Whisper model cache
+*.bin
+
+# Linters / type checkers
+.mypy_cache/
+.ruff_cache/
+
+# Data (keep structure, ignore large audio files)
+data/
